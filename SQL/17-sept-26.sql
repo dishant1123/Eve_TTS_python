@@ -77,3 +77,29 @@ where condition
 
 delete from dsstudents 
 where id=1;
+
+use  scott; 
+
+select * from employees ;
+
+/*
+use  employees table  
+1. print  only  those  employees who name  start with 'n'. 
+2. print  only  those  employees who name  who's second  letter start with 'e'.
+3. department wise salary . 
+4. print  employees who's does not reported as any  other manager_id -----> manager_id null. 
+5. print department wise salary  and print only those name  who's avg salary is  more than 8000. 
+6. write a difference  between  the  row_number ,rank, dense_rank. 
+7. department  wise  top  5 salary and  give the  rank.  ---->cte 
+8. what is CTE function , why we use , when we use  -----> write  in 1-2  line. 
+9. what is  partition ? 
+
+/*
+
+use scott;
+select *  from  employees; 
+
+select salary ,first_name 
+from  employees;
+
+
