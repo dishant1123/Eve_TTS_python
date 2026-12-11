@@ -38,7 +38,11 @@ arr =np.array([
 # print(arr[2:5,3:5])
 # print(arr[1:5:2 ,: : -2 ])
 # print(arr[ : : -2,0:5:3])
-print(arr[ : : ,-1: -4 :-1])
+# print(arr[ : : ,-1: -4 :-1])
+
+# arr[2:5] =100  
+arr[ 2:5 , 3:5] =99
+print(arr)
 
 """
 task :1 Get the following array using intrinsic methods and slicing: using np.ones +slicing 
@@ -49,7 +53,7 @@ task :1 Get the following array using intrinsic methods and slicing: using np.on
 1 0 0 0 1
 1 1 1 1 1 
 
-np.ones((5,5)) ----> 
+np.ones((5,5)) ---->   
 
 task :2 array shown below using advanced indexing : using  np.arange + slicing 
 
