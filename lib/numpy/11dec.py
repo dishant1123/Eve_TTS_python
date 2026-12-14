@@ -78,7 +78,7 @@ input  :
 
 output  :[[2,8,14,20]] 
 
-task :4  using  np.arange()  create the array  (5,6)
+task :4  using  np.arange()  create the array  (6,5)
 1 2 3 4 5
 6 7 8 9 10
 11 12 13 14 15
