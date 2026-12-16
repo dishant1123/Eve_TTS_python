@@ -100,8 +100,8 @@ print(np.median(arr))
 print(np.var(arr))
 print(np.std(arr))
 
-
 from scipy import stats
 # print(stats.mode(arr))[0]   -----> verify  
 
-# next session  : lin alg , ravel  flatten  ,loadtxt , genfromtxt ,picture 
+# next session  : lin alg , ravel  flatten  ,loadtxt , genfromtxt ,picture  
+
